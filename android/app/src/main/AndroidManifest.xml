@@ -11,6 +11,9 @@
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
+                        <meta-data
+                android:name="flutterEmbedding"
+                android:value="2" />
         </activity>
 
         <!-- 支付通知监听服务 -->
